@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+/* =========================================================
+   CareX Pilot Dynamic Color Themes
+   Default ("carex"): Matches the official CareX Pilot logo
+   (Deep Navy, Electric Azure Blue, Royal Violet)
+   ========================================================= */
+:root,
+[data-theme="carex"] {
+  --cx-page-bg: #f5f8ff;
+  --cx-dark-bar: #04153b;
+  --cx-dark-start: #04153b;
+  --cx-dark-mid: #0a2463;
+  --cx-dark-end: #4c1d95;
+  --cx-hero-tint: #eff6ff;
+  --cx-map-bg: #04153b;
+  --cx-map-accent: #0ea5e9;
+  --cx-map-stroke: #2563eb;
+
+  --color-indigo-50: #eff6ff;
+  --color-indigo-100: #dbeafe;
+  --color-indigo-200: #bfdbfe;
+  --color-indigo-300: #7dd3fc;
+  --color-indigo-400: #38bdf8;
+  --color-indigo-500: #0284c7;
+  --color-indigo-600: #1d4ed8;
+  --color-indigo-700: #1e40af;
+  --color-indigo-800: #1e3a8a;
+  --color-indigo-900: #0f2557;
+  --color-indigo-950: #04153b;
+}
+
+/* Theme 2: Evergreen Clinical & Warm Ivory */
+[data-theme="evergreen"] {
+  --cx-page-bg: #f8faf7;
+  --cx-dark-bar: #052e23;
+  --cx-dark-start: #052e23;
+  --cx-dark-mid: #064e3b;
+  --cx-dark-end: #0f766e;
+  --cx-hero-tint: #ecfdf5;
+  --cx-map-bg: #052e23;
+  --cx-map-accent: #10b981;
+  --cx-map-stroke: #059669;
+
+  --color-indigo-50: #ecfdf5;
+  --color-indigo-100: #d1fae5;
+  --color-indigo-200: #a7f3d0;
+  --color-indigo-300: #6ee7b7;
+  --color-indigo-400: #34d399;
+  --color-indigo-500: #10b981;
+  --color-indigo-600: #059669;
+  --color-indigo-700: #047857;
+  --color-indigo-800: #065f46;
+  --color-indigo-900: #064e3b;
+  --color-indigo-950: #022c22;
+}
+
+/* Theme 3: Royal Plum & Magenta Rose */
+[data-theme="plum"] {
+  --cx-page-bg: #fcf8fc;
+  --cx-dark-bar: #24073d;
+  --cx-dark-start: #24073d;
+  --cx-dark-mid: #4c1d95;
+  --cx-dark-end: #9d174d;
+  --cx-hero-tint: #fdf2f8;
+  --cx-map-bg: #24073d;
+  --cx-map-accent: #ec4899;
+  --cx-map-stroke: #9333ea;
+
+  --color-indigo-50: #fdf2f8;
+  --color-indigo-100: #fce7f3;
+  --color-indigo-200: #fbcfe8;
+  --color-indigo-300: #f472b6;
+  --color-indigo-400: #e879f9;
+  --color-indigo-500: #c026d3;
+  --color-indigo-600: #9333ea;
+  --color-indigo-700: #7e22ce;
+  --color-indigo-800: #6b21a8;
+  --color-indigo-900: #581c87;
+  --color-indigo-950: #2e1065;
+}
+
+/* Theme 4: Obsidian Charcoal & Warm Terracotta */
+[data-theme="copper"] {
+  --cx-page-bg: #faf8f5;
+  --cx-dark-bar: #18181b;
+  --cx-dark-start: #18181b;
+  --cx-dark-mid: #27272a;
+  --cx-dark-end: #7c2d12;
+  --cx-hero-tint: #fff7ed;
+  --cx-map-bg: #18181b;
+  --cx-map-accent: #f97316;
+  --cx-map-stroke: #ea580c;
+
+  --color-indigo-50: #fff7ed;
+  --color-indigo-100: #ffedd5;
+  --color-indigo-200: #fed7aa;
+  --color-indigo-300: #fdba74;
+  --color-indigo-400: #fb923c;
+  --color-indigo-500: #f97316;
+  --color-indigo-600: #ea580c;
+  --color-indigo-700: #c2410c;
+  --color-indigo-800: #9a3412;
+  --color-indigo-900: #7c2d12;
+  --color-indigo-950: #431407;
+}
+
+/* Theme 5: Oceanic Teal & Midnight Sapphire */
+[data-theme="oceanic"] {
+  --cx-page-bg: #f4fafa;
+  --cx-dark-bar: #06283d;
+  --cx-dark-start: #06283d;
+  --cx-dark-mid: #0c4a6e;
+  --cx-dark-end: #0f766e;
+  --cx-hero-tint: #ecfeff;
+  --cx-map-bg: #06283d;
+  --cx-map-accent: #14b8a6;
+  --cx-map-stroke: #0d9488;
+
+  --color-indigo-50: #f0fdfa;
+  --color-indigo-100: #ccfbf1;
+  --color-indigo-200: #99f6e4;
+  --color-indigo-300: #5eead4;
+  --color-indigo-400: #2dd4bf;
+  --color-indigo-500: #14b8a6;
+  --color-indigo-600: #0d9488;
+  --color-indigo-700: #0f766e;
+  --color-indigo-800: #115e59;
+  --color-indigo-900: #134e4a;
+  --color-indigo-950: #042f2e;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #0f172a;
+    background-color: var(--cx-page-bg);
+    transition: background-color 0.25s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom scrollbar for clean UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glass-panel-dark {
+  background: rgba(4, 21, 59, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cx-dark-gradient {
+  background-image: linear-gradient(135deg, var(--cx-dark-start), var(--cx-dark-mid), var(--cx-dark-end));
+}

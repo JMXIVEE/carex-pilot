@@ -1,0 +1,18 @@
+{
+  "name": "carex-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CAREX PILOT — Healthcare caregiving marketplace",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build && npm --prefix server run check",
+    "migrate": "npm --prefix server run migrate",
+    "migrate:rollback": "npm --prefix server run migrate:rollback",
+    "seed:dev": "npm --prefix server run seed:dev",
+    "admin:create": "npm --prefix server run admin:create",
+    "test:server": "npm --prefix server test",
+    "test:e2e": "playwright test",
+    "audit:all": "npm --prefix server audit && npm --prefix client audit"
+  }
+}

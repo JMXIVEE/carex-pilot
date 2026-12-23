@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Build outputs
+dist/
+client/dist/
+build/
+coverage/
+
+# Private uploads & runtime storage
+server/storage/private/*
+!server/storage/private/.gitkeep
+server/storage/uploads/*
+!server/storage/uploads/.gitkeep
+uploads/
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+playwright-report/
+test-results/
+.cache/
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Backup / dump files
+*.sql.bak
+*.dump
+*.sqlite
+*.db
+
+# Local showcase backup & generated docs
+G studio/
+CAREX_PILOT_Budget_Allocation_Plan.docx

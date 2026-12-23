@@ -1,0 +1,6 @@
+{
+  "name": "CAREX PILOT - Smart Caregiving Platform",
+  "description": "Connecting people with the right care, at the right time. Intelligent matching, verified caretaker credentials, instant care dispatch, and comprehensive care dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

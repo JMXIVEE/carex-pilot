@@ -1,0 +1,17 @@
+{
+  "name": "CAREX PILOT — Smart Caregiving Platform",
+  "short_name": "CAREX PILOT",
+  "description": "Connecting people with the right care, at the right time.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "/assets/aistudio/CarexPilot__Caring_Connections_in_Motion_b72ae859.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

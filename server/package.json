@@ -1,0 +1,32 @@
+{
+  "name": "carex-pilot-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/app.js",
+    "migrate": "knex migrate:latest --knexfile knexfile.js",
+    "migrate:rollback": "knex migrate:rollback --knexfile knexfile.js",
+    "migrate:status": "knex migrate:status --knexfile knexfile.js",
+    "seed:dev": "knex seed:run --knexfile knexfile.js",
+    "admin:create": "node src/scripts/admin-create.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "knex": "^3.1.0",
+    "multer": "^2.0.0",
+    "mysql2": "^3.12.0",
+    "nodemailer": "^10.6.8",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  }
+}

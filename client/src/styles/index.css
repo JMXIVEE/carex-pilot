@@ -1,0 +1,68 @@
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/dm-sans/400.css";
+@import "@fontsource/dm-sans/500.css";
+@import "@fontsource/dm-sans/600.css";
+@import "@fontsource/dm-sans/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-forest: #163832;
+  --color-darkest: #051F20;
+  --color-pine: #0B2B26;
+  --color-midgreen: #235347;
+  --color-sage: #8EB69B;
+  --color-mint: #DAF1DE;
+  --color-navy: #0B1F2A;
+  --color-teal: #2F7F79;
+  --color-warm: #F6F4EE;
+  --color-line: #E6E8E6;
+  --color-charcoal: #1E2623;
+  --color-muted: #52605B;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  html {
+    font-family: "DM Sans", ui-sans-serif, sans-serif;
+    color: var(--color-charcoal);
+    background-color: var(--color-warm);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Manrope", ui-sans-serif, sans-serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #2F7F79;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Specific-property restrained transitions (Rule 4.3 #5: no transition: all) */
+.cx-interactive {
+  transition-property: background-color, border-color, color, box-shadow, transform, opacity;
+  transition-duration: 160ms;
+  transition-timing-function: ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
